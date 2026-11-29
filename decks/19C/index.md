@@ -42,5 +42,5 @@
 
 - [*Tess of the d'Urbervilles* 1](hardy/hardy1.html)
 - [*Tess of the d'Urbervilles* 2](hardy/hardy2.html)
-- [*Tess of the d'Urbervilles* 3](hardy/hardy3.html)
+- *Tess of the d'Urbervilles* 3
 - [*Tess of the d'Urbervilles* 4](hardy/hardy4a.html)
