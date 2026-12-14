@@ -28,6 +28,8 @@
 - [*Middlemarch* 2](eliot/eliot2a.html)
 - [*Middlemarch* 3](eliot/eliot3a.html)
 - [*Middlemarch* 4](eliot/eliot4.html)
+- [*Middlearch*
+  5](https://livejohnshopkins-my.sharepoint.com/:b:/g/personal/jrosent9_jh_edu/IQDqQMg2bMCWRbueYWoDCHxRAaYFzb31tBz0cSHF8Ju1iJk?e=WOyNzh)
 - [*Middlemarch* 6 (10/28)](eliot/eliot6b.html)
 - [*Middlemarch* 7 (11/2)](eliot/eliot7.html)
 - [*Middlemarch* 8 (11/4)](eliot/eliot8.html)
@@ -42,5 +44,6 @@
 
 - [*Tess of the d'Urbervilles* 1](hardy/hardy1.html)
 - [*Tess of the d'Urbervilles* 2](hardy/hardy2.html)
-- *Tess of the d'Urbervilles* 3
+- [*Tess of the d'Urbervilles*
+  3](https://docs.google.com/presentation/d/1IhjBUx7lXjpcyKo3zSsX9zpCKgO98uGz8LUtfMO_8GY/edit?usp=sharing)
 - [*Tess of the d'Urbervilles* 4](hardy/hardy4a.html)
